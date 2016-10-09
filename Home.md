@@ -1,1 +1,3 @@
-Welcome to the novel wiki!
+Bem vindo ao Wiki do Novel!
+
+
